@@ -20,7 +20,7 @@ I bring a strong human dimension to transformation. I use co-creation, clear com
 
 I also build practical AI-enabled applications, agents, specialist personas, prompt frameworks and multi-stage workflows. I am a business-led solution builder rather than a traditional software engineer: I translate needs into structured requirements, workflows, controls and test cases, then use AI-assisted prototyping and iteration to create tools that reduce repetitive work, improve analysis and strengthen decision-making.
 
-My current independent work includes publishing books and developing digital products and business propositions in quizzes, photobooks and professional mentoring. This gives me a practical setting in which to apply customer research, commercial judgement, operating-process design, technology-assisted prototyping and quality control. [Read more about this work](#independent-publishing-and-product-development).
+My current independent work includes publishing books and developing digital products and business propositions in quizzes, photobooks and professional mentoring. This gives me a practical setting in which to apply customer research, commercial judgement, operating-process design, technology-assisted prototyping and quality control. [Explore my publishing and entrepreneurship portfolio](publishing/).
 
 \---
 
@@ -204,6 +204,8 @@ I use generative AI as a practical extension of the way I have approached proble
 ### Independent Publishing & Product Development — Sep 2026 to Present
 
 **Author, editor and independent project developer**
+
+[View the illustrated publishing and entrepreneurship portfolio](publishing/) — book covers, published titles, forthcoming books and business projects.
 
 Since leaving Prudential in September 2026, I have been developing a portfolio of publishing and digital-product projects. The work involves defining an audience and a useful proposition, organising research, designing repeatable workflows, developing and reviewing prototypes, evaluating commercial options and taking finished work through to publication.
 
