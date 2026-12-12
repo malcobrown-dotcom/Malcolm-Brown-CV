@@ -20,6 +20,8 @@ I bring a strong human dimension to transformation. I use co-creation, clear com
 
 I also build practical AI-enabled applications, agents, specialist personas, prompt frameworks and multi-stage workflows. I am a business-led solution builder rather than a traditional software engineer: I translate needs into structured requirements, workflows, controls and test cases, then use AI-assisted prototyping and iteration to create tools that reduce repetitive work, improve analysis and strengthen decision-making.
 
+My current independent work includes publishing books and developing digital products and business propositions in quizzes, photobooks and professional mentoring. This gives me a practical setting in which to apply customer research, commercial judgement, operating-process design, technology-assisted prototyping and quality control. [Read more about this work](#independent-publishing-and-product-development).
+
 \---
 
 ## How I Create Value
@@ -41,6 +43,7 @@ My career has followed a consistent pattern:
 * [Career Impact at a Glance](#career-impact-at-a-glance)
 * [AI-Enabled Applications, Agents \& Workflows](#ai-enabled-applications-agents-and-workflows)
 * [Career Experience](#career-experience)
+* [Independent Publishing & Product Development](#independent-publishing-and-product-development)
 * [Core Skills \& Capabilities](#core-skills-and-capabilities)
 * [Education \& Professional Development](#education-and-professional-development)
 * [About Me](#about-me)
@@ -195,6 +198,52 @@ I use generative AI as a practical extension of the way I have approached proble
 <a id="career-experience"></a>
 
 ## 🏢 Career Experience
+
+<a id="independent-publishing-and-product-development"></a>
+
+### Independent Publishing & Product Development — Sep 2026 to Present
+
+**Author, editor and independent project developer**
+
+Since leaving Prudential in September 2026, I have been developing a portfolio of publishing and digital-product projects. The work involves defining an audience and a useful proposition, organising research, designing repeatable workflows, developing and reviewing prototypes, evaluating commercial options and taking finished work through to publication.
+
+This applies the same disciplines I use in larger organisations: establish the current position, define the intended outcome, identify what is missing, and work through the decisions and delivery needed to close the gap.
+
+#### Published books
+
+* **The Heavyweight Years: World Championship Boxing 1999–2009** — author of a researched account of heavyweight championship boxing across 1999–2009, with a fight register, fighter index and supporting sources. Published in Kindle and paperback formats.
+* **Tao Te Ching (Illustrated)** — editor of a modern English adaptation of James Legge’s 1891 translation, with reading notes, illustrations and supporting material. Published in Kindle and paperback formats.
+* **The Tao in a Restless World: A contemporary companion to the Tao Te Ching** — author of contemporary reflections and everyday examples connecting the text with modern life. Published in Kindle and paperback formats.
+
+Across these projects, I have managed research, editorial development, illustration and book-production requirements, format preparation, publication metadata, pricing decisions and distribution through Amazon KDP. I am also developing the marketing approach, including descriptions, category and keyword research, and supporting content.
+
+#### Further books in development
+
+* **Questioning Existence** — developing a practical guide to writing and running quiz nights, drawing on many years of international quizmastering. The manuscript and question bank are in editorial and factual review.
+* **Heavyweight Theatre** — developing a separate second boxing book, extending the narrative into the personalities, rivalries, promotional conflicts and commercial forces surrounding the fights. The manuscript remains in development.
+
+#### Products and business propositions
+
+| Project | Current stage | Work and intended proposition |
+| --- | --- | --- |
+| **Customisable quiz subscription** | Proposition and product requirements in development | Developing an international quiz service drawing on an established question archive and quizmastering experience. Planned controls cover audience, geography, cultural relevance, difficulty, length, categories and round formats, with complete quiz packs and scoring tools. |
+| **Photobook creation service** | Working private prototype and pilot development | Developing a photobook studio that turns photographs and shared experiences into editable books. The prototype includes photograph import, editable proofs and saved revisions. Work also covers customer journeys, supplier evaluation, unit economics and fulfilment planning, using a Cambodia group trip as a practical pilot. |
+| **Professional mentoring** | Service proposition and pilot design | Designing an asynchronous mentoring service for managers and emerging leaders, with defined customer scope, delivery workflows, pricing hypotheses and pilot criteria. The service is at the design stage. |
+| **Guided business-planning product** | Concept exploration | Exploring a structured workflow that turns customer inputs into an initial business plan and practical next steps. |
+
+#### Relevance to my professional work
+
+* **Strategy into delivery:** translating broad ideas into a defined proposition, requirements, decisions and a sequence of deliverables.
+* **Product and customer thinking:** designing around the audience, the customer journey and the practical experience of using the finished product.
+* **Commercial and operating discipline:** comparing suppliers, modelling unit economics, exploring pricing and defining how work could be delivered consistently.
+* **Technology-assisted development:** using AI-assisted research, structured workflows and iterative prototyping while retaining responsibility for judgement, source checking and quality.
+* **Communication and knowledge products:** making complex material accessible and turning experience, research and working methods into usable publications and tools.
+
+I continue to pursue senior business management, strategy execution, transformation, PMO and workforce leadership opportunities in Singapore and APAC.
+
+*Status reviewed: 12 December 2026.*
+
+\---
 
 ### Prudential, Singapore — Aug 2024 to Sep 2026
 
