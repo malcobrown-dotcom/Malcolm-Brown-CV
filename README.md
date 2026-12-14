@@ -219,10 +219,11 @@ This applies the same disciplines I use in larger organisations: establish the c
 
 Across these projects, I have managed research, editorial development, illustration and book-production requirements, format preparation, publication metadata, pricing decisions and distribution through Amazon KDP. I am also developing the marketing approach, including descriptions, category and keyword research, and supporting content.
 
-#### Further books in development
+#### Submitted for publication and forthcoming books
 
-* **Questioning Existence** — developing a practical guide to writing and running quiz nights, drawing on many years of international quizmastering. The manuscript and question bank are in editorial and factual review.
+* **Questioning Existence: A Quizmaster’s Guide to Writing and Running Brilliant Quiz Nights** — a practical guide drawing on many years of international quizmastering. Submitted for publication on 14 December 2026; retail availability is not yet confirmed.
 * **Heavyweight Theatre** — developing a separate second boxing book, extending the narrative into the personalities, rivalries, promotional conflicts and commercial forces surrounding the fights. The manuscript remains in development.
+* **Who Won the Argument? Fifteen Great Debates from Socrates to Artificial Intelligence** — a history of fifteen defining debates, examining their participants, arguments, historical context, reception and consequences, and how judgements about who won can change over time. Manuscript in development.
 
 #### Products and business propositions
 
@@ -243,7 +244,7 @@ Across these projects, I have managed research, editorial development, illustrat
 
 I continue to pursue senior business management, strategy execution, transformation, PMO and workforce leadership opportunities in Singapore and APAC.
 
-*Status reviewed: 12 December 2026.*
+*Publishing update: 14 December 2026.*
 
 \---
 
