@@ -216,12 +216,12 @@ This applies the same disciplines I use in larger organisations: establish the c
 * **The Heavyweight Years: World Championship Boxing 1999–2009** — author of a researched account of heavyweight championship boxing across 1999–2009, with a fight register, fighter index and supporting sources. Published in Kindle and paperback formats.
 * **Tao Te Ching (Illustrated)** — editor of a modern English adaptation of James Legge’s 1891 translation, with reading notes, illustrations and supporting material. Published in Kindle and paperback formats.
 * **The Tao in a Restless World: A contemporary companion to the Tao Te Ching** — author of contemporary reflections and everyday examples connecting the text with modern life. Published in Kindle and paperback formats.
+* **Questioning Existence: A Quizmaster’s Guide to Writing and Running Brilliant Quiz Nights** — author of a practical guide to question writing, hosting, scoring and creating an engaging quiz night, drawing on many years of international quizmastering. Published on 14 December 2026.
 
 Across these projects, I have managed research, editorial development, illustration and book-production requirements, format preparation, publication metadata, pricing decisions and distribution through Amazon KDP. I am also developing the marketing approach, including descriptions, category and keyword research, and supporting content.
 
-#### Submitted for publication and forthcoming books
+#### Forthcoming books
 
-* **Questioning Existence: A Quizmaster’s Guide to Writing and Running Brilliant Quiz Nights** — a practical guide drawing on many years of international quizmastering. Submitted for publication on 14 December 2026; retail availability is not yet confirmed.
 * **Heavyweight Theatre** — developing a separate second boxing book, extending the narrative into the personalities, rivalries, promotional conflicts and commercial forces surrounding the fights. The manuscript remains in development.
 * **Who Won the Argument? Fifteen Great Debates from Socrates to Artificial Intelligence** — a history of fifteen defining debates, examining their participants, arguments, historical context, reception and consequences, and how judgements about who won can change over time. Manuscript in development.
 
