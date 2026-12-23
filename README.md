@@ -216,7 +216,7 @@ This applies the same disciplines I use in larger organisations: establish the c
 * **The Heavyweight Years: World Championship Boxing 1999–2009** — author of a researched account of heavyweight championship boxing across 1999–2009, with a fight register, fighter index and supporting sources. Published in Kindle and paperback formats.
 * **Tao Te Ching (Illustrated)** — editor of a modern English adaptation of James Legge’s 1891 translation, with reading notes, illustrations and supporting material. Published in Kindle and paperback formats.
 * **The Tao in a Restless World: A contemporary companion to the Tao Te Ching** — author of contemporary reflections and everyday examples connecting the text with modern life. Published in Kindle and paperback formats.
-* **Questioning Existence: A Quizmaster’s Guide to Writing and Running Brilliant Quiz Nights** — author of a practical guide to question writing, hosting, scoring and creating an engaging quiz night, drawing on many years of international quizmastering. Published on 14 December 2026.
+* **[Questioning Existence: A comprehensive guide to running brilliant trivia nights](https://questioning-existence-malcolm-brown.lovableattic2.chatgpt.site/)** — author of a practical guide to question writing, hosting, scoring and creating an engaging quiz night, drawing on many years of international quizmastering. Published on 14 December 2026.
 
 Across these projects, I have managed research, editorial development, illustration and book-production requirements, format preparation, publication metadata, pricing decisions and distribution through Amazon KDP. I am also developing the marketing approach, including descriptions, category and keyword research, and supporting content.
 
